@@ -144,7 +144,7 @@ Open this page:
 
     http://localhost:8080/count.html
 
-It may not work if you open it directly from disk using a `file://` URL because of a null origin (WebSockets cross site security policy). (NOTE the URL in the image is wrong:)
+It may not work if you open it directly from disk using a `file://` URL because of a null origin (WebSockets cross site security policy):
 
 [[example-count.png]]
 
