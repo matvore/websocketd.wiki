@@ -59,7 +59,7 @@ $ ./count.sh
 
 ## Starting the WebSocket server
 
-Now we have our program, it's time to turn it into a server. We start `websocketd`:
+Now we have our program, it's time to turn it into a server. We start `websocketd` in the same directory that `count.html` and `count.sh` are saved:
 
 ```bash
 $ websocketd --port=8080 --staticdir=. ./count.sh
@@ -67,9 +67,9 @@ $ websocketd --port=8080 --staticdir=. ./count.sh
 
 The parameters we supplied are:
 
-    --port=8080    Port to listen on.
-    --staticdir=.  Allow websocketd to serve count.html as a static file
-    ./count.sh     The program to run when a WebSocket connection is established.
+    --port=8080          Port to listen on.
+    --staticdir=SOMEDIR  Allow websocketd to serve files under SOMEDIR as static files.
+    ./count.sh           The program to run when a WebSocket connection is established.
 
 There is now a WebSocket end point, available at `ws://localhost:8080/`.
 
